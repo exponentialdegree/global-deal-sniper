@@ -1,20 +1,4 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1yoS6LxX22D5VACjcaXvwgc9JCkFuLLBT
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+# Global Deal Sniper
+Run `npm ci` and `npm run dev`, then open the loopback address Vite prints. No sign-in or token is needed to build marketplace search links. Links open the seller’s search page; the app does not verify live listings, prices, ratings or availability. No cross-currency ranking is shown.
+An optional **Request AI estimates** button uses a locally configured Gemini key only after you press it. Estimates are unverified examples, not scraped listings. Put your key in the ignored `.env.local`, never in source or an environment variable prefixed by `VITE_`. Keep the demo server on loopback. Build and preview with `npm run build` and `npm run preview`. Static deployments support only marketplace search links: the AI route requires a suitable private backend. Do not expose the local API on the public internet.
+Run `npm test` for mock-only checks. No provider is contacted by the tests.
